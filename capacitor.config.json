@@ -1,0 +1,9 @@
+{
+  "appId": "com.soundspace.music",
+  "appName": "Soundspace",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
